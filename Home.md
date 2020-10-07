@@ -1,3 +1,3 @@
 Welcome to the ethplc wiki!
 
-(Setup)[Setup]
+[Setup](Setup)
