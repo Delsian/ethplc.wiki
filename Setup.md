@@ -51,10 +51,13 @@ Run
 cd /share
 git clone git@github.com:Delsian/ethplc.git
 cd ethplc
-sudo apt install raspberrypi-kernel-headers
-sudo make
-sudo make install
-sudo make dts
+sudo -s
+apt install raspberrypi-kernel-headers
+make
+make install
+make dts
+modprobe ethplc
+reboot
 ```
 
 # tcpdump
