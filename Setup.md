@@ -27,6 +27,10 @@ Run apt upgrade and reboot for latest kernel
 Add:
 
 ```
+[global]
+security = user
+encrypt passwords = true
+guest account = nobody
 [share]
 Comment = Pi shared folder
 Path = /share
@@ -36,10 +40,7 @@ only guest = no
 create mask = 0777
 directory mask = 0777
 Public = yes
-Guest ok = yes
 ```
-
-Remove Guest ok = yes
 
 Run
 
